@@ -1,0 +1,205 @@
+id,name,country,iso3,lat,lon,airports,manual
+cairo-eg,Cairo,Egypt,EGY,30.0444,31.2357,CAI SPX,0
+lagos-ng,Lagos,Nigeria,NGA,6.4541,3.3947,LOS,0
+luanda-ao,Luanda,Angola,AGO,-8.8273,13.244,NBJ,0
+kinshasa-cd,Kinshasa,DR Congo,COD,-4.3217,15.3123,FIH,0
+dar-es-salaam-tz,Dar es Salaam,Tanzania,TZA,-6.8161,39.2804,DAR,0
+alexandria-eg,Alexandria,Egypt,EGY,31.1992,29.8952,HBE,0
+johannesburg-za,Johannesburg,South Africa,ZAF,-26.205,28.0497,JNB HLA,0
+khartoum-sd,Khartoum,Sudan,SDN,15.5636,32.5349,KRT,0
+addis-ababa-et,Addis Ababa,Ethiopia,ETH,9.0358,38.7524,ADD,0
+abidjan-ci,Abidjan,Ivory Coast,CIV,5.3204,-4.0161,ABJ,0
+nairobi-ke,Nairobi,Kenya,KEN,-1.2864,36.8172,NBO WIL,0
+accra-gh,Accra,Ghana,GHA,5.5571,-0.2012,ACC,0
+yaounde-cm,Yaoundé,Cameroon,CMR,3.869,11.5213,NSI,0
+kampala-ug,Kampala,Uganda,UGA,0.3177,32.5814,EBB,0
+kano-ng,Kano,Nigeria,NGA,11.994,8.522,KAN,0
+cape-town-za,Cape Town,South Africa,ZAF,-33.9288,18.4172,CPT,0
+casablanca-ma,Casablanca,Morocco,MAR,33.5945,-7.62,CMN,0
+mogadishu-so,Mogadishu,Somalia,SOM,2.0349,45.3419,MGQ,0
+kumasi-gh,Kumasi,Ghana,GHA,6.6986,-1.6233,KMS,0
+bamako-ml,Bamako,Mali,MLI,12.6493,-8.0003,BKO,0
+douala-cm,Douala,Cameroon,CMR,4.0429,9.7062,DLA,0
+antananarivo-mg,Antananarivo,Madagascar,MDG,-18.91,47.5256,TNR,0
+dakar-sn,Dakar,Senegal,SEN,14.6934,-17.4479,DSS,0
+ibadan-ng,Ibadan,Nigeria,NGA,7.3784,3.8972,IBA,0
+brazzaville-cg,Brazzaville,Congo,COG,-4.2694,15.2712,BZV,0
+lusaka-zm,Lusaka,Zambia,ZMB,-15.4163,28.2818,LUN,0
+tokyo-jp,Tokyo,Japan,JPN,35.6812,139.7671,HND NRT,0
+shanghai-cn,Shanghai,China,CHN,31.2323,121.4691,PVG SHA,0
+guangzhou-cn,Guangzhou,China,CHN,23.1288,113.259,CAN,0
+seoul-kr,Seoul,South Korea,KOR,37.5665,126.978,ICN GMP,0
+beijing-cn,Beijing,China,CHN,39.9057,116.3913,PEK PKX,0
+shenzhen-cn,Shenzhen,China,CHN,22.5446,114.0545,SZX,0
+osaka-jp,Osaka,Japan,JPN,34.6938,135.5015,KIX ITM UKB,0
+suzhou-cn,Suzhou,China,CHN,31.3111,120.6213,WUX SHA,0
+nagoya-jp,Nagoya,Japan,JPN,35.1851,136.8998,NGO NKM,0
+hong-kong-hk,Hong Kong,Hong Kong,HKG,22.2818,114.1583,HKG,0
+busan-kr,Busan,South Korea,KOR,35.18,129.0752,PUS,0
+daegu-kr,Daegu,South Korea,KOR,35.8713,128.6018,TAE,0
+fukuoka-jp,Fukuoka,Japan,JPN,33.5899,130.4018,FUK,0
+macau-mo,Macau,Macau,MAC,22.1899,113.538,MFM,0
+sapporo-jp,Sapporo,Japan,JPN,43.0619,141.3543,CTS OKD,0
+ulaanbaatar-mn,Ulaanbaatar,Mongolia,MNG,47.9185,106.9177,UBN,0
+jakarta-id,Jakarta,Indonesia,IDN,-6.1754,106.8272,CGK HLP,0
+manila-ph,Manila,Philippines,PHL,14.5904,120.9804,MNL,0
+bangkok-th,Bangkok,Thailand,THA,13.7525,100.4935,BKK DMK,0
+ho-chi-minh-city-vn,Ho Chi Minh City,Vietnam,VNM,10.7769,106.7009,SGN,0
+bandung-id,Bandung,Indonesia,IDN,-6.9218,107.6071,BDO KJT,0
+kuala-lumpur-my,Kuala Lumpur,Malaysia,MYS,3.1517,101.6942,KUL SZB,0
+surabaya-id,Surabaya,Indonesia,IDN,-7.2463,112.7378,SUB,0
+yangon-mm,Yangon,Myanmar,MMR,16.7967,96.161,RGN,0
+hanoi-vn,Hanoi,Vietnam,VNM,21.0283,105.854,HAN,0
+singapore-sg,Singapore,Singapore,SGP,1.2868,103.8545,SIN,0
+medan-id,Medan,Indonesia,IDN,3.5895,98.6742,KNO,0
+cebu-ph,Cebu,Philippines,PHL,10.2935,123.9018,CEB,0
+yogyakarta-id,Yogyakarta,Indonesia,IDN,-7.8013,110.3647,YIA JOG,0
+phnom-penh-kh,Phnom Penh,Cambodia,KHM,11.5683,104.9224,KTI,0
+dhaka-bd,Dhaka,Bangladesh,BGD,23.7644,90.389,DAC,0
+delhi-in,Delhi,India,IND,28.6665,77.217,DEL DXN HDO,0
+kolkata-in,Kolkata,India,IND,22.5726,88.3639,CCU,0
+karachi-pk,Karachi,Pakistan,PAK,24.8607,67.0011,KHI,0
+mumbai-in,Mumbai,India,IND,19.055,72.8692,BOM NMI,0
+lahore-pk,Lahore,Pakistan,PAK,31.5657,74.3142,LHE,0
+bengaluru-in,Bengaluru,India,IND,12.9768,77.5901,BLR,0
+chennai-in,Chennai,India,IND,13.0801,80.2808,MAA,0
+tehran-ir,Tehran,Iran,IRN,35.6893,51.3896,IKA THR,0
+kabul-af,Kabul,Afghanistan,AFG,34.527,69.1851,KBL,0
+faisalabad-pk,Faisalabad,Pakistan,PAK,31.4221,73.0923,LYP,0
+mashhad-ir,Mashhad,Iran,IRN,36.2975,59.6059,MHD,0
+istanbul-tr,Istanbul,Turkey,TUR,41.0369,28.985,IST SAW,0
+riyadh-sa,Riyadh,Saudi Arabia,SAU,24.6389,46.716,RUH,0
+amman-jo,Amman,Jordan,JOR,31.9516,35.924,AMM,0
+baghdad-iq,Baghdad,Iraq,IRQ,33.3062,44.3872,BGW,0
+dubai-ae,Dubai,United Arab Emirates,ARE,25.1972,55.2744,DXB DWC,0
+damascus-sy,Damascus,Syria,SYR,33.5131,36.3096,DAM,0
+jeddah-sa,Jeddah,Saudi Arabia,SAU,21.5504,39.1742,JED,0
+kuwait-city-kw,Kuwait City,Kuwait,KWT,29.3797,47.9734,KWI,0
+tashkent-uz,Tashkent,Uzbekistan,UZB,41.3123,69.2787,TAS,0
+ankara-tr,Ankara,Turkey,TUR,39.9208,32.854,ESB,0
+aleppo-sy,Aleppo,Syria,SYR,36.1992,37.1637,ALP,0
+izmir-tr,Izmir,Turkey,TUR,38.4193,27.1285,ADB,0
+tel-aviv-il,Tel Aviv,Israel,ISR,32.0853,34.7818,TLV,0
+almaty-kz,Almaty,Kazakhstan,KAZ,43.238,76.945,ALA,0
+dammam-sa,Dammam,Saudi Arabia,SAU,26.4368,50.104,DMM,0
+bursa-tr,Bursa,Turkey,TUR,40.1826,29.0675,YEI,0
+doha-qa,Doha,Qatar,QAT,25.2856,51.5264,DOH,0
+basra-iq,Basra,Iraq,IRQ,30.4952,47.8091,BSR,0
+baku-az,Baku,Azerbaijan,AZE,40.3756,49.8328,GYD,0
+beirut-lb,Beirut,Lebanon,LBN,33.8959,35.4784,BEY,0
+mecca-sa,Mecca,Saudi Arabia,SAU,21.4208,39.8269,JED,0
+moscow-ru,Moscow,Russia,RUS,55.7505,37.6175,SVO DME VKO ZIA,0
+london-gb,London,United Kingdom,GBR,51.5074,-0.1278,LHR LGW STN LTN LCY SEN,0
+paris-fr,Paris,France,FRA,48.8589,2.32,CDG ORY BVA,0
+madrid-es,Madrid,Spain,ESP,40.4168,-3.7035,MAD,0
+saint-petersburg-ru,Saint Petersburg,Russia,RUS,59.9387,30.3162,LED,0
+barcelona-es,Barcelona,Spain,ESP,41.3826,2.1771,BCN,0
+berlin-de,Berlin,Germany,DEU,52.52,13.405,BER,0
+athens-gr,Athens,Greece,GRC,37.9756,23.7348,ATH,0
+naples-it,Naples,Italy,ITA,40.8359,14.2488,NAP,0
+essen-de,Essen,Germany,DEU,51.4582,7.0158,DUS DTM,0
+birmingham-gb,Birmingham,United Kingdom,GBR,52.4814,-1.8998,BHX,0
+milan-it,Milan,Italy,ITA,45.4642,9.1896,MXP LIN BGY,0
+manchester-gb,Manchester,United Kingdom,GBR,53.481,-2.2374,MAN,0
+rome-it,Rome,Italy,ITA,41.8933,12.4829,FCO CIA,0
+vienna-at,Vienna,Austria,AUT,48.2084,16.3725,VIE,0
+minsk-by,Minsk,Belarus,BLR,53.9025,27.5618,MSQ,0
+lisbon-pt,Lisbon,Portugal,PRT,38.7139,-9.1394,LIS,0
+bucharest-ro,Bucharest,Romania,ROU,44.4361,26.1027,OTP BBU,0
+warsaw-pl,Warsaw,Poland,POL,52.232,21.0067,WAW WMI,0
+munich-de,Munich,Germany,DEU,48.1371,11.5754,MUC,0
+hamburg-de,Hamburg,Germany,DEU,53.5502,10.0013,HAM,0
+budapest-hu,Budapest,Hungary,HUN,47.4979,19.0402,BUD,0
+stockholm-se,Stockholm,Sweden,SWE,59.3251,18.0711,ARN BMA NYO,0
+brussels-be,Brussels,Belgium,BEL,50.8467,4.3525,BRU CRL,0
+valencia-es,Valencia,Spain,ESP,39.4697,-0.3763,VLC,0
+novosibirsk-ru,Novosibirsk,Russia,RUS,55.0302,82.9204,OVB,0
+amsterdam-nl,Amsterdam,Netherlands,NLD,52.3731,4.8925,AMS,0
+copenhagen-dk,Copenhagen,Denmark,DNK,55.6867,12.5701,CPH,0
+liverpool-gb,Liverpool,United Kingdom,GBR,53.4106,-2.9779,LPL,0
+lyon-fr,Lyon,France,FRA,45.7578,4.832,LYS,0
+prague-cz,Prague,Czechia,CZE,50.0875,14.4213,PRG,0
+nizhny-novgorod-ru,Nizhny Novgorod,Russia,RUS,56.3265,44.0051,GOJ,0
+turin-it,Turin,Italy,ITA,45.0678,7.6825,TRN,0
+yekaterinburg-ru,Yekaterinburg,Russia,RUS,56.8382,60.6008,SVX,0
+dublin-ie,Dublin,Ireland,IRL,53.3494,-6.2606,DUB,0
+cologne-de,Cologne,Germany,DEU,50.9384,6.96,CGN DUS,0
+sao-paulo-br,São Paulo,Brazil,BRA,-23.5507,-46.6334,GRU CGH VCP,0
+mexico-city-mx,Mexico City,Mexico,MEX,19.4326,-99.1332,MEX NLU,0
+buenos-aires-ar,Buenos Aires,Argentina,ARG,-34.6037,-58.3816,EZE AEP,0
+bogota-co,Bogotá,Colombia,COL,4.6097,-74.0818,BOG,0
+lima-pe,Lima,Peru,PER,-12.046,-77.0306,LIM,0
+rio-de-janeiro-br,Rio de Janeiro,Brazil,BRA,-22.9064,-43.1822,GIG SDU,0
+santiago-cl,Santiago,Chile,CHL,-33.4377,-70.6511,SCL,0
+santo-domingo-do,Santo Domingo,Dominican Republic,DOM,18.4714,-69.8918,SDQ JBQ,0
+belo-horizonte-br,Belo Horizonte,Brazil,BRA,-19.9286,-43.935,CNF,0
+guadalajara-mx,Guadalajara,Mexico,MEX,20.672,-103.3384,GDL,0
+monterrey-mx,Monterrey,Mexico,MEX,25.6802,-100.3153,MTY,0
+recife-br,Recife,Brazil,BRA,-8.0585,-34.8848,REC,0
+medellin-co,Medellín,Colombia,COL,6.2502,-75.5683,MDE EOH,0
+fortaleza-br,Fortaleza,Brazil,BRA,-3.7275,-38.5275,FOR,0
+guayaquil-ec,Guayaquil,Ecuador,ECU,-2.1901,-79.8869,GYE,0
+guatemala-city-gt,Guatemala City,Guatemala,GTM,14.6416,-90.5133,GUA,0
+cali-co,Cali,Colombia,COL,3.452,-76.5325,CLO,0
+caracas-ve,Caracas,Venezuela,VEN,10.5061,-66.9146,CCS,0
+quito-ec,Quito,Ecuador,ECU,-0.2202,-78.5123,UIO,0
+barranquilla-co,Barranquilla,Colombia,COL,10.9939,-74.7926,BAQ,0
+san-jose-cr,San José,Costa Rica,CRI,9.9328,-84.0796,SJO,0
+maracaibo-ve,Maracaibo,Venezuela,VEN,10.6498,-71.6444,MAR,0
+la-paz-bo,La Paz,Bolivia,BOL,-16.4955,-68.1336,LPB,0
+santa-cruz-de-la-sierra-bo,Santa Cruz de la Sierra,Bolivia,BOL,-17.7834,-63.1821,VVI,0
+puebla-mx,Puebla,Mexico,MEX,19.0438,-98.1982,PBC,0
+port-au-prince-ht,Port-au-Prince,Haiti,HTI,18.5473,-72.3396,PAP,0
+new-york-us,New York,United States,USA,40.7127,-74.006,JFK EWR LGA HPN ISP SWF,0
+los-angeles-us,Los Angeles,United States,USA,34.0537,-118.2428,LAX BUR LGB SNA ONT,0
+toronto-ca,Toronto,Canada,CAN,43.6532,-79.3832,YYZ YTZ,0
+houston-us,Houston,United States,USA,29.7589,-95.3677,IAH HOU,0
+chicago-us,Chicago,United States,USA,41.8756,-87.6244,ORD MDW,0
+washington-us,Washington,United States,USA,38.8951,-77.0364,IAD DCA BWI,0
+san-francisco-us,San Francisco,United States,USA,37.7879,-122.4075,SFO OAK SJC,0
+miami-us,Miami,United States,USA,25.7742,-80.1936,MIA FLL,0
+montreal-ca,Montreal,Canada,CAN,45.5032,-73.5698,YUL YHU,0
+denver-us,Denver,United States,USA,39.7392,-104.9849,DEN,0
+philadelphia-us,Philadelphia,United States,USA,39.9527,-75.1635,PHL,0
+las-vegas-us,Las Vegas,United States,USA,36.1674,-115.1484,LAS,0
+phoenix-us,Phoenix,United States,USA,33.4484,-112.0741,PHX AZA,0
+san-diego-us,San Diego,United States,USA,32.7157,-117.1638,SAN,0
+vancouver-ca,Vancouver,Canada,CAN,49.2827,-123.1207,YVR,0
+san-antonio-us,San Antonio,United States,USA,29.4246,-98.4951,SAT,0
+calgary-ca,Calgary,Canada,CAN,51.0456,-114.0575,YYC,0
+edmonton-ca,Edmonton,Canada,CAN,53.5462,-113.4912,YEG,0
+sydney-au,Sydney,Australia,AUS,-33.8698,151.2083,SYD WSI,0
+melbourne-au,Melbourne,Australia,AUS,-37.8142,144.9632,MEL AVV,0
+auckland-nz,Auckland,New Zealand,NZL,-36.8521,174.7632,AKL,0
+perth-au,Perth,Australia,AUS,-31.9559,115.8606,PER,0
+brisbane-au,Brisbane,Australia,AUS,-27.469,153.0235,BNE,0
+adelaide-au,Adelaide,Australia,AUS,-34.9282,138.5999,ADL,0
+zurich-ch,Zurich,Switzerland,CHE,47.3769,8.5417,ZRH,1
+geneva-ch,Geneva,Switzerland,CHE,46.2018,6.1466,GVA,1
+edinburgh-gb,Edinburgh,United Kingdom,GBR,55.9533,-3.1884,EDI,1
+tallinn-ee,Tallinn,Estonia,EST,59.4372,24.7573,TLL,1
+riga-lv,Riga,Latvia,LVA,56.9494,24.1052,RIX,1
+vilnius-lt,Vilnius,Lithuania,LTU,54.687,25.2829,VNO,1
+helsinki-fi,Helsinki,Finland,FIN,60.1666,24.9435,HEL,1
+oslo-no,Oslo,Norway,NOR,59.9133,10.739,OSL TRF,1
+reykjavik-is,Reykjavík,Iceland,ISL,64.146,-21.9422,KEF RKV,1
+porto-pt,Porto,Portugal,PRT,41.1502,-8.6103,OPO,1
+krakow-pl,Kraków,Poland,POL,50.0619,19.9369,KRK,1
+ljubljana-si,Ljubljana,Slovenia,SVN,46.05,14.5069,LJU,1
+zagreb-hr,Zagreb,Croatia,HRV,45.8131,15.9773,ZAG,1
+belgrade-rs,Belgrade,Serbia,SRB,44.8178,20.4569,BEG,1
+sofia-bg,Sofia,Bulgaria,BGR,42.6977,23.3217,SOF,1
+frankfurt-de,Frankfurt,Germany,DEU,50.1106,8.6821,FRA HHN,1
+malaga-es,Málaga,Spain,ESP,36.7202,-4.4203,AGP,1
+wellington-nz,Wellington,New Zealand,NZL,-41.2888,174.7772,WLG,1
+tbilisi-ge,Tbilisi,Georgia,GEO,41.6934,44.8015,TBS,1
+yerevan-am,Yerevan,Armenia,ARM,40.1777,44.5126,EVN,1
+montevideo-uy,Montevideo,Uruguay,URY,-34.9059,-56.1913,MVD,1
+panama-city-pa,Panama City,Panama,PAN,8.9936,-79.5197,PTY BLB,1
+kyoto-jp,Kyoto,Japan,JPN,35.0116,135.7681,ITM KIX UKB,1
+chiang-mai-th,Chiang Mai,Thailand,THA,18.7883,98.9859,CNX,1
+kigali-rw,Kigali,Rwanda,RWA,-1.95,30.0588,KGL,1
+seattle-us,Seattle,United States,USA,47.6038,-122.3301,SEA PAE,1
+boston-us,Boston,United States,USA,42.3588,-71.0578,BOS,1
+austin-us,Austin,United States,USA,30.2649,-97.7474,AUS,1
+abu-dhabi-ae,Abu Dhabi,United Arab Emirates,ARE,24.4538,54.3774,AUH,1

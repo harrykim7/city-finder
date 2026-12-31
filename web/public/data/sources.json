@@ -1,0 +1,87 @@
+{
+ "wb_gni": {
+  "name": "World Bank income",
+  "url": "https://data.worldbank.org/indicator/NY.GNP.PCAP.CD",
+  "licence": "CC BY 4.0"
+ },
+ "aalto_adm1": {
+  "name": "Aalto regional income",
+  "url": "https://doi.org/10.5281/zenodo.14056855",
+  "licence": "CC BY 4.0"
+ },
+ "wb_pli": {
+  "name": "World Bank price level",
+  "url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI",
+  "licence": "CC BY 4.0"
+ },
+ "wb_homicide": {
+  "name": "UNODC via World Bank",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+  "licence": "CC BY 4.0"
+ },
+ "wb_wgi_pv": {
+  "name": "World Bank stability",
+  "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+  "licence": "CC BY 4.0"
+ },
+ "wb_uhc": {
+  "name": "WHO via World Bank",
+  "url": "https://data.worldbank.org/indicator/SH_UHC_SCI",
+  "licence": "CC BY 4.0"
+ },
+ "openmeteo_era5": {
+  "name": "Open-Meteo ERA5",
+  "url": "https://open-meteo.com/en/docs/historical-weather-api",
+  "licence": "CC BY 4.0"
+ },
+ "itdp_atlas": {
+  "name": "ITDP Atlas",
+  "url": "https://atlas.itdp.org",
+  "licence": "ODbL"
+ },
+ "osm_overpass": {
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL"
+ },
+ "overture_places": {
+  "name": "Overture Maps",
+  "url": "https://docs.overturemaps.org/attribution/",
+  "licence": "CDLA Permissive 2.0, Apache 2.0 and CC0"
+ },
+ "terrain_tiles": {
+  "name": "Terrain Tiles on AWS",
+  "url": "https://registry.opendata.aws/terrain-tiles/",
+  "licence": "Open, credit the elevation sources"
+ },
+ "overture_beaches": {
+  "name": "OpenStreetMap via Overture",
+  "url": "https://docs.overturemaps.org/attribution/",
+  "licence": "ODbL"
+ },
+ "un_wup": {
+  "name": "UN World Urbanization Prospects 2025",
+  "url": "https://population.un.org/wup/",
+  "licence": "CC BY 3.0 IGO"
+ },
+ "worldpop": {
+  "name": "WorldPop",
+  "url": "https://www.worldpop.org/",
+  "licence": "CC BY 4.0"
+ },
+ "wb_migrants": {
+  "name": "UN via World Bank",
+  "url": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS",
+  "licence": "CC BY 4.0"
+ },
+ "ookla_2026q3": {
+  "name": "Speedtest by Ookla",
+  "url": "https://registry.opendata.aws/speedtest-global-performance/",
+  "licence": "CC BY-NC-SA 4.0"
+ },
+ "wikipedia_airports": {
+  "name": "Wikipedia",
+  "url": "https://en.wikipedia.org",
+  "licence": "CC BY-SA 4.0"
+ }
+}

@@ -1,0 +1,209 @@
+# name | country | iso3 | airports | manual. Airport lists written by hand; OurAirports checks the codes.
+Cairo|Egypt|EGY|CAI SPX
+Lagos|Nigeria|NGA|LOS
+Luanda|Angola|AGO|NBJ
+Kinshasa|DR Congo|COD|FIH
+Dar es Salaam|Tanzania|TZA|DAR
+Alexandria|Egypt|EGY|HBE
+Johannesburg|South Africa|ZAF|JNB HLA
+Khartoum|Sudan|SDN|KRT
+Addis Ababa|Ethiopia|ETH|ADD
+Abidjan|Ivory Coast|CIV|ABJ
+Nairobi|Kenya|KEN|NBO WIL
+Accra|Ghana|GHA|ACC
+Yaounde|Cameroon|CMR|NSI
+Kampala|Uganda|UGA|EBB
+Kano|Nigeria|NGA|KAN
+Cape Town|South Africa|ZAF|CPT
+Casablanca|Morocco|MAR|CMN
+Mogadishu|Somalia|SOM|MGQ
+Kumasi|Ghana|GHA|KMS
+Bamako|Mali|MLI|BKO
+Douala|Cameroon|CMR|DLA
+Antananarivo|Madagascar|MDG|TNR
+Dakar|Senegal|SEN|DSS
+Ibadan|Nigeria|NGA|IBA
+Brazzaville|Congo|COG|BZV
+Lusaka|Zambia|ZMB|LUN
+Tokyo|Japan|JPN|HND NRT
+Shanghai|China|CHN|PVG SHA
+Guangzhou|China|CHN|CAN
+Seoul|South Korea|KOR|ICN GMP
+Beijing|China|CHN|PEK PKX
+Shenzhen|China|CHN|SZX
+Osaka|Japan|JPN|KIX ITM UKB
+Suzhou|China|CHN|WUX SHA
+Nagoya|Japan|JPN|NGO NKM
+Hong Kong|Hong Kong|HKG|HKG
+Busan|South Korea|KOR|PUS
+Daegu|South Korea|KOR|TAE
+Fukuoka|Japan|JPN|FUK
+Macau|Macau|MAC|MFM
+Sapporo|Japan|JPN|CTS OKD
+Ulaanbaatar|Mongolia|MNG|UBN
+Jakarta|Indonesia|IDN|CGK HLP
+Manila|Philippines|PHL|MNL
+Bangkok|Thailand|THA|BKK DMK
+Ho Chi Minh City|Vietnam|VNM|SGN
+Bandung|Indonesia|IDN|BDO KJT
+Kuala Lumpur|Malaysia|MYS|KUL SZB
+Surabaya|Indonesia|IDN|SUB
+Yangon|Myanmar|MMR|RGN
+Hanoi|Vietnam|VNM|HAN
+Singapore|Singapore|SGP|SIN
+Medan|Indonesia|IDN|KNO
+Cebu|Philippines|PHL|CEB
+Yogyakarta|Indonesia|IDN|YIA JOG
+Phnom Penh|Cambodia|KHM|KTI
+Dhaka|Bangladesh|BGD|DAC
+Delhi|India|IND|DEL DXN HDO
+Kolkata|India|IND|CCU
+Karachi|Pakistan|PAK|KHI
+Mumbai|India|IND|BOM NMI
+Lahore|Pakistan|PAK|LHE
+Bengaluru|India|IND|BLR
+Chennai|India|IND|MAA
+Tehran|Iran|IRN|IKA THR
+Kabul|Afghanistan|AFG|KBL
+Faisalabad|Pakistan|PAK|LYP
+Mashhad|Iran|IRN|MHD
+Istanbul|Turkey|TUR|IST SAW
+Riyadh|Saudi Arabia|SAU|RUH
+Amman|Jordan|JOR|AMM
+Baghdad|Iraq|IRQ|BGW
+Dubai|United Arab Emirates|ARE|DXB DWC
+Damascus|Syria|SYR|DAM
+Jeddah|Saudi Arabia|SAU|JED
+Kuwait City|Kuwait|KWT|KWI
+Tashkent|Uzbekistan|UZB|TAS
+Ankara|Turkey|TUR|ESB
+Aleppo|Syria|SYR|ALP
+Izmir|Turkey|TUR|ADB
+Tel Aviv|Israel|ISR|TLV
+Almaty|Kazakhstan|KAZ|ALA
+Dammam|Saudi Arabia|SAU|DMM
+Bursa|Turkey|TUR|YEI
+Doha|Qatar|QAT|DOH
+Basra|Iraq|IRQ|BSR
+Baku|Azerbaijan|AZE|GYD
+Beirut|Lebanon|LBN|BEY
+Mecca|Saudi Arabia|SAU|JED
+Moscow|Russia|RUS|SVO DME VKO ZIA
+London|United Kingdom|GBR|LHR LGW STN LTN LCY SEN
+Paris|France|FRA|CDG ORY BVA
+Madrid|Spain|ESP|MAD
+Saint Petersburg|Russia|RUS|LED
+Barcelona|Spain|ESP|BCN
+Berlin|Germany|DEU|BER
+Athens|Greece|GRC|ATH
+Naples|Italy|ITA|NAP
+Essen|Germany|DEU|DUS DTM
+Birmingham|United Kingdom|GBR|BHX
+Milan|Italy|ITA|MXP LIN BGY
+Manchester|United Kingdom|GBR|MAN
+Rome|Italy|ITA|FCO CIA
+Vienna|Austria|AUT|VIE
+Minsk|Belarus|BLR|MSQ
+Lisbon|Portugal|PRT|LIS
+Bucharest|Romania|ROU|OTP BBU
+Warsaw|Poland|POL|WAW WMI
+Munich|Germany|DEU|MUC
+Hamburg|Germany|DEU|HAM
+Budapest|Hungary|HUN|BUD
+Stockholm|Sweden|SWE|ARN BMA NYO
+Brussels|Belgium|BEL|BRU CRL
+Valencia|Spain|ESP|VLC
+Novosibirsk|Russia|RUS|OVB
+Amsterdam|Netherlands|NLD|AMS
+Copenhagen|Denmark|DNK|CPH
+Liverpool|United Kingdom|GBR|LPL
+Lyon|France|FRA|LYS
+Prague|Czechia|CZE|PRG
+Nizhny Novgorod|Russia|RUS|GOJ
+Turin|Italy|ITA|TRN
+Yekaterinburg|Russia|RUS|SVX
+Dublin|Ireland|IRL|DUB
+Cologne|Germany|DEU|CGN DUS
+Sao Paulo|Brazil|BRA|GRU CGH VCP
+Mexico City|Mexico|MEX|MEX NLU
+Buenos Aires|Argentina|ARG|EZE AEP
+Bogota|Colombia|COL|BOG
+Lima|Peru|PER|LIM
+Rio de Janeiro|Brazil|BRA|GIG SDU
+Santiago|Chile|CHL|SCL
+Santo Domingo|Dominican Republic|DOM|SDQ JBQ
+Belo Horizonte|Brazil|BRA|CNF
+Guadalajara|Mexico|MEX|GDL
+Monterrey|Mexico|MEX|MTY
+Recife|Brazil|BRA|REC
+Medellin|Colombia|COL|MDE EOH
+Fortaleza|Brazil|BRA|FOR
+Guayaquil|Ecuador|ECU|GYE
+Guatemala City|Guatemala|GTM|GUA
+Cali|Colombia|COL|CLO
+Caracas|Venezuela|VEN|CCS
+Quito|Ecuador|ECU|UIO
+Barranquilla|Colombia|COL|BAQ
+San Jose|Costa Rica|CRI|SJO
+Maracaibo|Venezuela|VEN|MAR
+La Paz|Bolivia|BOL|LPB
+Santa Cruz de la Sierra|Bolivia|BOL|VVI
+Puebla|Mexico|MEX|PBC
+Port-au-Prince|Haiti|HTI|PAP
+New York|United States|USA|JFK EWR LGA HPN ISP SWF
+Los Angeles|United States|USA|LAX BUR LGB SNA ONT
+Toronto|Canada|CAN|YYZ YTZ
+Houston|United States|USA|IAH HOU
+Chicago|United States|USA|ORD MDW
+Washington|United States|USA|IAD DCA BWI
+San Francisco|United States|USA|SFO OAK SJC
+Miami|United States|USA|MIA FLL
+Montreal|Canada|CAN|YUL YHU
+Denver|United States|USA|DEN
+Philadelphia|United States|USA|PHL
+Las Vegas|United States|USA|LAS
+Phoenix|United States|USA|PHX AZA
+San Diego|United States|USA|SAN
+Vancouver|Canada|CAN|YVR
+San Antonio|United States|USA|SAT
+Calgary|Canada|CAN|YYC
+Edmonton|Canada|CAN|YEG
+Sydney|Australia|AUS|SYD WSI
+Melbourne|Australia|AUS|MEL AVV
+Auckland|New Zealand|NZL|AKL
+Perth|Australia|AUS|PER
+Brisbane|Australia|AUS|BNE
+Adelaide|Australia|AUS|ADL
+Zurich|Switzerland|CHE|ZRH|1
+Geneva|Switzerland|CHE|GVA|1
+Edinburgh|United Kingdom|GBR|EDI|1
+Tallinn|Estonia|EST|TLL|1
+Riga|Latvia|LVA|RIX|1
+Vilnius|Lithuania|LTU|VNO|1
+Helsinki|Finland|FIN|HEL|1
+Oslo|Norway|NOR|OSL TRF|1
+Reykjavik|Iceland|ISL|KEF RKV|1
+Porto|Portugal|PRT|OPO|1
+Krakow|Poland|POL|KRK|1
+Ljubljana|Slovenia|SVN|LJU|1
+Zagreb|Croatia|HRV|ZAG|1
+Belgrade|Serbia|SRB|BEG|1
+Sofia|Bulgaria|BGR|SOF|1
+Frankfurt|Germany|DEU|FRA HHN|1
+Malaga|Spain|ESP|AGP|1
+Wellington|New Zealand|NZL|WLG|1
+Tbilisi|Georgia|GEO|TBS|1
+Yerevan|Armenia|ARM|EVN|1
+Montevideo|Uruguay|URY|MVD|1
+Panama City|Panama|PAN|PTY BLB|1
+Kyoto|Japan|JPN|ITM KIX UKB|1
+Chiang Mai|Thailand|THA|CNX|1
+Kigali|Rwanda|RWA|KGL|1
+Seattle|United States|USA|SEA PAE|1
+Boston|United States|USA|BOS|1
+Austin|United States|USA|AUS|1
+Abu Dhabi|United Arab Emirates|ARE|AUH|1
+# Dropped: Kyiv and Kharkiv (Ukraine) have no scheduled flights during the war.
+# Dropped: Taipei (no World Bank, WHO or EF figures for Taiwan) and Pyongyang (no income, price, homicide, internet or EF figures).
+# Dropped: Sanaa (Yemen), no scheduled destinations listed at its airport.
+# Dropped: Port Moresby (Papua New Guinea), four factors missing: safety, transit, walkability, English.

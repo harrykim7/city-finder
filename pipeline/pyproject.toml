@@ -1,0 +1,15 @@
+[project]
+name = "city-finder-pipeline"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "duckdb>=2.0.1",
+    "geopandas>=1.2.1",
+    "lxml>=6.2.1",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pdfplumber>=0.11.11",
+    "pytest>=9.2.0",
+    "requests>=2.34.2",
+]

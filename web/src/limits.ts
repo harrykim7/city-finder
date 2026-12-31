@@ -1,0 +1,22 @@
+/** The main weakness of each factor, for the methods page. */
+export const LIMITS: Record<string, string> = {
+  mountains: "Straight-line distance, not travel time. It says nothing about how good the hiking or skiing is.",
+  beaches: "Straight-line distance to a mapped beach at least 300 m long. It says nothing about water quality or whether it is warm enough to swim. Lakes count only if they are about the size of the Great Lakes.",
+  size: "The whole built-up area, not the city limits. The UN joins some neighbouring cities, so Kyoto has no figure of its own.",
+  lively: "A stand-in for bustle, not a count of people out on the street. People living nearby count for two thirds and places for one third, because the map of places has big gaps in China and much of Africa.",
+  diversity: "One figure for the whole country, so Toronto gets the same as Calgary. A country with many ethnic groups or languages but few immigrants, such as India, scores low.",
+  income: "An average over everyone in the region, not what a newcomer would earn. It is before adjusting for prices. Russian regions are huge, so Moscow looks too low.",
+  cost: "One figure for the whole country, so an expensive city looks as cheap as the rest of its country.",
+  safety: "Homicide only. It says nothing about theft or harassment. Many cities have only a national figure, and figures from before 2016 are left out.",
+  country: "Every city in a country gets the same value. Health coverage measures access to essential services, not waiting times, cost, or what a foreigner can use.",
+  temperature: "From a weather model on a coarse grid, so coasts and hills blur.",
+  extremes: "Judged by how the hottest part of the day feels, so muggy nights and freezing nights after milder days are not counted. It looks outdoors only.",
+  sunny: "Modelled, and higher than weather stations record, especially in hazy tropical cities. Use it to compare, not to plan.",
+  air: "Waiting for the European Commission’s city database to come back online.",
+  transit: "Leaves out most suburban rail and ordinary buses, and lines opened recently. Some zeros look wrong, such as Riyadh and Ho Chi Minh City.",
+  walk: "Ignores pavement quality, hills and heat.",
+  nightlife: "OpenStreetMap and Overture often disagree by a factor of ten, so we take the average on a log scale. Lounges and hookah bars count in Overture only.",
+  internet: "Speed only, not price or outages. No data for Russia, Belarus, Iran or Syria.",
+  flights: "Counted from airport pages that volunteers edit. Ignores price and how often flights run.",
+  english: "People choose to take the test, so they don’t represent everyone. Countries where English is the main everyday language get full marks without a test.",
+};

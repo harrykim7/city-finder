@@ -1,0 +1,205 @@
+city_id,adm_id,adm_km,hdc,hdc_name,hdc_km,hdc_next,hdc_next_km
+cairo-eg,560101,,04605,The Cairo / Giza / Shubra al Khayma area,4.9,The Banha area,42.8
+lagos-ng,1400114,0.0,01289,The Lagos / Ikeja area,16.7,The Ikorodu area,24.2
+luanda-ao,30204,0.0,01082,The Luanda area,11.5,The Malanje area,351.3
+kinshasa-cd,390101,0.0,01876,The Kinshasa area,8.8,The Brazzaville area,10.8
+dar-es-salaam-tz,1980207,0.0,03570,The Dar es-Salaam area,10.1,The Zanzibar City area,73.3
+alexandria-eg,560102,0.0,00291,The Alexandria area,7.2,The Damanhur area,57.3
+johannesburg-za,2130107,0.0,03512,The Johannesburg / Soweto / Randburg area,3.5,The Masetjhaba View / Geluksdal area,37.2
+khartoum-sd,1660106,0.0,04155,The Khartoum / Omdurman / Bahri area,4.8,The Al-Ubayyid area,362.8
+addis-ababa-et,600110,0.0,05862,The Addis Ababa area,4.9,The Adama area,79.7
+abidjan-ci,370101,0.0,02996,The Abidjan / Abobo / Yopougon area,4.0,The Sekondi-Takoradi area,254.8
+nairobi-ke,990101,0.0,01717,The Nairobi area,5.7,The Nakuru area,137.6
+accra-gh,690103,0.0,03175,The Accra / Tema area,8.4,The Lomé area,173.4
+yaounde-cm,380102,0.0,02276,The Yaoundé area,2.0,The Douala area,199.0
+kampala-ug,1990101,0.0,01711,The Kampala / Kira / Nansana area,1.6,The Bunia area,293.8
+kano-ng,1400111,0.0,08125,The Kano area,0.7,The Zaria area,133.7
+cape-town-za,2130101,0.0,00431,The Cape Town area,15.7,The Gqeberha area,658.1
+casablanca-ma,1180103,0.0,02102,The Casablanca / Mohammedia area,7.8,The Rabat / Salé / Temara area,85.5
+mogadishu-so,1730116,0.0,02967,The Mogadishu area,4.7,The Hargeisa area,848.7
+kumasi-gh,690106,0.0,01284,The Kumasi area,1.2,The Sekondi-Takoradi area,196.1
+bamako-ml,1260108,0.0,00391,The Bamako area,4.3,The Bobo-Dioulasso area,434.0
+douala-cm,380105,0.0,00832,The Douala area,3.6,The Malabo area,109.5
+antananarivo-mg,1210101,0.0,01985,The Antananarivo area,4.8,The Nampula area,965.9
+dakar-sn,1670101,0.0,00039,The Dakar / Guédiawaye / Pikine area,9.7,The M'bour area,57.4
+ibadan-ng,1400118,0.0,02880,The Ibadan area,2.7,The Oyo area,51.2
+brazzaville-cg,,,00427,The Brazzaville area,3.4,The Kinshasa area,15.9
+lusaka-zm,2140105,0.0,01517,The Lusaka area,2.4,The Ndola area,273.6
+tokyo-jp,970104,0.0,05929,The Tokyo / Yokohama / Kawasaki area,10.4,The Toyohashi / Toyokawa area,238.8
+shanghai-cn,360109,0.0,11345,The Shanghai / Pudong / Taicang area,5.9,The Changshu area,81.8
+guangzhou-cn,360119,0.0,10937,The Huadu area,28.7,The Shenzhen / Guangzhou / Foshan area,41.5
+seoul-kr,1040101,0.0,00348,The Seoul / Incheon / Suwon area,11.1,The Cheongju-si area,112.1
+beijing-cn,360101,0.0,08745,The Beijing / Shunyi / Mentougou area,6.4,The Langfang / Anci / Guangyang area,49.8
+shenzhen-cn,360119,0.0,11155,The Tuen Mun / Tin Shui Wai / Yuen Long area,15.1,The Sha Tin / Ma On Shan area,22.6
+osaka-jp,970107,0.0,04399,The Osaka / Kobe / Kyoto area,6.2,The Nara / Kashihara / Ikoma area,25.0
+suzhou-cn,360110,0.0,11199,The Suzhou / Wuxi / Suzhou Industrial Park area,10.2,The Changshu area,40.4
+nagoya-jp,970106,0.0,05213,The Nagoya / Gifu / Ichinomiya area,7.4,The Toyohashi / Toyokawa area,63.1
+hong-kong-hk,,,11185,The Hong Kong / Kowloon area,3.6,The Sha Tin / Ma On Shan area,14.2
+busan-kr,1040102,0.0,03920,The Busan area,3.1,The Changwon area,40.9
+daegu-kr,1040103,0.0,02920,The Daegu / Gyeongsan-si area,1.3,The Changwon area,72.3
+fukuoka-jp,970110,0.0,00907,The Fukuoka / Kasuga / Chikushino area,3.8,The Kitakyushu / Shimonoseki / Nogata area,53.2
+macau-mo,,,11079,The Zhuhai / Macau / Xiangzhou area,11.5,The Tuen Mun / Tin Shui Wai / Yuen Long area,54.2
+sapporo-jp,970101,0.0,00351,The Sapporo / Ebetsu area,1.9,The Sendai / Natori / Tagajo area,533.3
+ulaanbaatar-mn,1300105,0.0,00337,The Ulaanbaatar area,3.3,The Baotou / Hondlon District / Qingshan area,836.9
+jakarta-id,860110,0.0,05472,The Jakarta / Bekasi / Tangerang area,21.5,The Cipanas / Palasari / Sindanglaya area,67.1
+manila-ph,1510101,0.0,02323,The Quezon City / Manila / Caloocan area,2.3,The Angeles / San Fernando / Mabalacat area,69.0
+bangkok-th,1880101,0.0,02315,The Bangkok / Nonthaburi / Pak Kret area,6.9,The Phnom Penh / Ta Khmao area,534.5
+ho-chi-minh-city-vn,2080105,0.0,05239,The Ho Chi Minh City / Thủ Đức / Thủ Dầu Một area,8.5,The Cần Thơ area,135.0
+bandung-id,860111,0.0,05748,The Bandung / Cimahi area,4.6,The Tarogong / Garut area,45.5
+kuala-lumpur-my,1360114,0.0,01648,The Kuala Lumpur / Kajang / Klang area,11.6,The Malacca City area,118.2
+surabaya-id,860114,0.0,07459,The Surabaya / Sidoarjo / Bangil area,22.4,The Malang / Batu area,78.4
+yangon-mm,1280112,0.0,05029,The Yangon area,9.7,The Pyinmana / Za Bu Thi Ri area,327.7
+hanoi-vn,2080101,0.0,01999,The Hanoi / Từ Sơn area,2.7,The Hải Phòng area,86.3
+singapore-sg,168,0.0,00178,The Singapore area,6.8,The Sembawang / Yishun / Simpang area,17.4
+medan-id,860102,0.0,01646,The Medan / Binjai area,2.8,The George Town / George Town area,266.3
+cebu-ph,1510110,0.0,05065,The Cebu City / Lapu-Lapu / Mandaue area,1.7,The Bacolod / Talisay area,110.7
+yogyakarta-id,860113,0.0,06845,The Yogyakarta / Klaten area,10.3,The Surakarta / Karanganyar / Boyolali area,53.5
+phnom-penh-kh,1010108,0.0,01741,The Phnom Penh / Ta Khmao area,3.9,The Long Xuyên area,145.0
+dhaka-bd,180208,0.0,06000,The Savar area,26.5,The Louhajang / Dohar / Nawabganj area,30.3
+delhi-in,880124,0.0,07963,The Ghaziabad / Gurugram / Noida area,7.8,The Rasoi / Badh Khalsa / Kundli area,22.2
+kolkata-in,880122,0.0,11352,The Kolkata / Howrah / Maheshtala area,11.1,The Tamluk / Kolaghat / Bagnan area,57.3
+karachi-pk,1480102,0.0,02457,The Karachi area,10.4,The Hyderabad / Kotri area,147.8
+mumbai-in,880112,0.0,07599,The Mumbai / Thane / Navi Mumbai area,9.7,The Panvel area,24.9
+lahore-pk,1480101,0.0,07794,The Lahore / Sheikhupura / Ferozewala area,5.3,The Kasur area,51.5
+bengaluru-in,880109,0.0,09558,The Bengaluru area,3.6,The Mysuru area,127.2
+chennai-in,880121,0.0,10300,The Chennai / Tambaram / Avadi area,13.2,The Vellore area,124.9
+tehran-ir,900124,0.0,05174,The Tehran / Eslamshahr / Qods area,4.2,The Karaj / Andishe area,39.3
+kabul-af,20101,0.0,04865,The Kabul / Paghman area,4.5,The Jalalabad area,115.8
+faisalabad-pk,1480101,0.0,07428,The Faisalabad area,1.3,The Shahkot / Khurrianwala area,28.4
+mashhad-ir,900110,0.0,06897,The Mashhad area,9.2,The Ashgabat area,212.6
+istanbul-tr,1950101,0.0,02637,The Istanbul area,7.9,The Kocaeli area,84.0
+riyadh-sa,1650101,0.0,03026,The Riyadh area,5.2,The Al Ahsa / Al-Hofuf area,303.9
+amman-jo,960101,0.0,00992,The Amman / Zarqa / Sahab area,3.6,The Irbid area,67.5
+baghdad-iq,910108,0.0,03307,The Baghdad area,2.9,The Jafar Muhammad Ali / Habib ash Shalal area,38.1
+dubai-ae,6,0.0,01007,The Dubai / Sharjah / Ajman area,4.4,The Al Ain area,118.9
+damascus-sy,1840101,,01619,The Damascus area,2.5,The Beirut / Jounieh area,81.2
+jeddah-sa,1650102,0.0,01112,The Jeddah area,7.4,The Mecca area,69.1
+kuwait-city-kw,1050101,0.0,00475,The Kuwait City / Jileeb Al-Shiyukh area,14.7,The Basra area,128.3
+tashkent-uz,2030106,0.0,02907,The Tashkent area,3.0,The Shymkent area,117.8
+ankara-tr,1950105,0.0,04921,The Ankara area,3.8,The Sincan / Etimesgut area,21.9
+aleppo-sy,1840108,0.0,01799,The Aleppo area,3.2,The Hatay area,90.0
+izmir-tr,1950103,0.0,01094,The Izmir area,1.1,The Denizli area,183.5
+tel-aviv-il,93,0.0,00457,The Tel Aviv / Rishon LeZion / Petah Tikva area,4.8,The West Jerusalem area,50.1
+almaty-kz,980101,0.0,02847,The Almaty area,4.7,The Bishkek area,195.5
+dammam-sa,1650104,2.3,03576,The Dammam / Al Khubar area,1.8,The Manama / Riffa / A'ali area,52.9
+bursa-tr,1950104,0.0,03130,The Bursa area,4.6,The Istanbul area,89.3
+doha-qa,161,0.0,00153,The Doha / Al Rayyan area,7.4,The Manama / Riffa / A'ali area,140.0
+basra-iq,910118,0.0,05201,The Basra area,3.3,The Ahwaz area,127.5
+baku-az,130101,0.0,02221,The Baku / Khyrdalan area,6.7,The Sumgayit area,22.5
+beirut-lb,1070101,0.0,00458,The Beirut / Jounieh area,8.0,The Damascus area,89.3
+mecca-sa,1650102,0.0,01531,The Mecca area,0.6,The Jeddah area,63.2
+moscow-ru,1630101,0.0,02576,The Moscow / Balashikha / Mytishchi area,3.1,The Yaroslavl area,251.5
+london-gb,670107,0.0,05816,The London / Westminster / City of London area,0.5,The Leicester area,142.8
+paris-fr,630101,0.0,02878,The Paris / Argenteuil / Saint-Denis area,5.5,The Lille area,207.8
+madrid-es,580108,0.0,03338,The Madrid / Móstoles / Leganés area,3.5,The Zaragoza area,275.6
+saint-petersburg-ru,1630102,0.0,00586,The Saint Petersburg area,1.9,The Helsinki / Vantaa area,302.7
+barcelona-es,580112,0.0,05071,The Barcelona / l'Hospitalet de Llobregat area,8.9,The Toulouse area,255.7
+berlin-de,490103,0.0,05483,The Berlin area,1.9,The Leipzig area,149.0
+athens-gr,750101,0.0,00854,The Athens / Piraeus / Peristeri area,2.0,The Izmir area,302.4
+naples-it,940107,0.0,04490,The Naples / Giugliano in Campania area,8.0,The Rome area,186.2
+essen-de,490110,0.0,00693,The Essen / Duisburg / Bochum area,4.9,The Wuppertal / Solingen area,27.5
+birmingham-gb,670105,0.0,03888,The Birmingham / Wolverhampton area,5.3,The Leicester area,55.0
+milan-it,940104,0.0,01498,The Milan / Monza area,8.9,The Genoa area,118.5
+manchester-gb,670102,0.0,03340,The Manchester / Salford area,2.7,The Liverpool area,45.2
+rome-it,940121,0.0,03938,The Rome area,4.2,The Naples / Giugliano in Campania area,191.5
+vienna-at,120103,0.0,01081,The Vienna area,1.5,The Budapest area,216.8
+minsk-by,230105,0.0,00724,The Minsk area,1.4,The Homel area,276.4
+lisbon-pt,1570104,0.0,00231,The Lisbon / Amadora / Agualva-Cacém area,9.4,The Porto / Vila Nova de Gaia / Rio Tinto area,275.9
+bucharest-ro,1620108,0.0,02359,The Bucharest area,0.2,The Sofia area,294.5
+warsaw-pl,1540102,0.0,03712,The Warsaw area,1.6,The Lodz area,117.9
+munich-de,490102,0.0,05249,The Munich area,1.1,The Nuremberg / Fürth area,150.8
+hamburg-de,490106,0.0,04184,The Hamburg area,3.0,The Hanover area,130.6
+budapest-hu,850101,0.0,00964,The Budapest area,3.9,The Vienna area,214.7
+stockholm-se,1800101,0.0,01693,The Stockholm area,4.4,The Gothenburg area,390.6
+brussels-be,150101,0.0,01290,The Brussels area,1.7,The Antwerp area,41.5
+valencia-es,580113,0.0,04522,The Valencia / Torrent area,2.3,The Zaragoza area,246.4
+novosibirsk-ru,1630107,0.0,07358,The Novosibirsk area,2.0,The Omsk area,610.6
+amsterdam-nl,1420108,0.0,01590,The Amsterdam area,3.4,The Utrecht area,34.7
+copenhagen-dk,520101,0.0,00698,The Copenhagen area,4.3,The Gothenburg area,227.3
+liverpool-gb,670102,0.0,02264,The Liverpool area,4.5,The Manchester / Salford area,48.2
+lyon-fr,630118,0.0,03978,The Lyon / Villeurbanne area,2.9,The Turin area,231.3
+prague-cz,480101,0.0,00560,The Prague area,2.5,The Dresden area,116.3
+nizhny-novgorod-ru,1630105,0.0,04644,The Nizhny Novgorod area,6.4,The Yaroslavl area,293.3
+turin-it,940101,0.0,00070,The Turin area,2.9,The Genoa area,120.5
+yekaterinburg-ru,1630106,0.0,07057,The Yekaterinburg area,1.0,The Chelyabinsk area,193.9
+dublin-ie,890104,0.0,00394,The Dublin area,2.7,The Liverpool area,222.4
+cologne-de,490110,0.0,01186,The Cologne / Leverkusen / Bergisch Gladbach area,4.3,The Bonn area,19.6
+sao-paulo-br,270120,0.0,07277,The São Paulo / Guarulhos area,4.6,The Santos / São Vicente / Guarujá area,54.3
+mexico-city-mx,1230109,0.0,05402,The Mexico City / Ecatepec / Nezahualcóyotl area,4.2,The Toluca / Lerma area,53.3
+buenos-aires-ar,70101,0.0,04443,The Buenos Aires / Lanús / Avellaneda area,17.0,The La Plata / Berisso area,51.0
+bogota-co,410103,0.0,03881,The Bogota / Soacha area,7.0,The Ibagué / Ibagué area,124.9
+lima-pe,1500105,0.0,02171,The Lima / Callao area,3.9,The Trujillo area,490.9
+rio-de-janeiro-br,270119,0.0,07890,The Sao Goncalo / Niterói / Itaboraí area,20.0,The Rio de Janeiro / Duque de Caxias area,22.8
+santiago-cl,350113,0.0,02334,The Santiago area,4.4,The Viña del Mar / Valparaíso / Quilpué area,91.0
+santo-domingo-do,530101,0.0,01667,The Santo Domingo area,2.6,The Santiago de los Caballeros area,138.5
+belo-horizonte-br,270117,0.0,07676,The Belo Horizonte / Belo Horizonte area,8.4,The Juiz de Fora area,210.8
+guadalajara-mx,1230114,0.0,03105,The Guadalajara / Zapopan / Tlaquepaque area,4.5,The Aguascalientes area,173.8
+monterrey-mx,1230119,0.0,06131,The Monterrey / Guadalupe / Apodaca area,5.3,The Saltillo area,72.2
+recife-br,270113,0.0,08388,The Recife / Jaboatão dos Guararapes area,4.9,The João Pessoa / Santa Rita area,101.7
+medellin-co,410101,0.0,02676,The Medellín / Bello / Medellin area,1.9,The Rionegro area,23.9
+fortaleza-br,270110,0.0,08154,The Fortaleza / Caucaia / Maracanaú area,7.4,The Natal area,432.8
+guayaquil-ec,550101,0.0,00792,The Guayaquil / Durán area,4.3,The Cuenca area,124.4
+guatemala-city-gt,780101,0.0,02089,The Guatemala City / Villa Nueva / Mixco area,5.3,The San Salvador / Santa Tecla area,176.5
+cali-co,410124,0.0,01158,The Cali area,2.7,The Pereira area,177.3
+caracas-ve,2050101,0.0,03837,The Caracas area,5.1,The Maracay / Turmero / Santa Rita area,75.5
+quito-ec,550102,0.0,02544,The Quito / Sangolqui area,2.2,The Guayaquil / Durán area,265.4
+barranquilla-co,410102,0.0,03968,The Barranquilla area,5.9,The Cartagena area,102.8
+san-jose-cr,440101,0.0,00363,The San José / Heredia / Alajuela area,5.2,The Managua area,341.1
+maracaibo-ve,2050123,0.0,01268,The Maracaibo / San Francisco area,1.9,The Valledupar area,178.0
+la-paz-bo,260102,0.0,00212,The El Alto / La Paz area,4.7,The Cochabamba / Sacaba / Quillacollo area,232.2
+santa-cruz-de-la-sierra-bo,260107,0.0,01375,The Santa Cruz de la Sierra area,3.3,The Cochabamba / Sacaba / Quillacollo area,319.5
+puebla-mx,1230121,0.0,05853,The Puebla area,1.0,The Mexico City / Ecatepec / Nezahualcóyotl area,106.1
+port-au-prince-ht,840101,0.0,01269,The Port-au-Prince / Carrefour / Delmas area,4.7,The Santiago de los Caballeros area,200.9
+new-york-us,2020133,,08099,The New York / Newark / Jersey City area,6.0,The Philadelphia / Camden area,126.8
+los-angeles-us,2020105,0.0,02007,The Los Angeles / Long Beach / Anaheim area,23.4,The Bakersfield area,163.2
+toronto-ca,330106,0.0,02869,The Toronto / Mississauga / Brampton area,12.4,The Cleveland area,303.8
+houston-us,2020144,0.0,06167,The Houston / Pasadena / Sugar Land area,9.1,The Austin / Round Rock area,238.2
+chicago-us,2020114,0.0,07532,The Chicago / Evanston / Elmhurst area,13.5,The Milwaukee area,131.2
+washington-us,2020109,0.0,07910,The Washington / Arlington / Alexandria area,8.2,The Baltimore / Dundalk / Towson area,59.2
+san-francisco-us,2020105,0.0,01461,The San Jose / San Francisco / Oakland area,35.3,The Sacramento / Elk Grove / Roseville area,126.5
+miami-us,2020110,0.0,07168,The Miami / Hialeah / Fort Lauderdale area,38.8,The Orlando / Kissimmee area,328.3
+montreal-ca,330105,0.0,03700,The Montreal / Laval / Longueuil area,8.3,The Ottawa / Gatineau area,167.1
+denver-us,2020106,0.0,05932,The Denver / Aurora / Lakewood area,1.9,The Provo / Lehi area,580.8
+philadelphia-us,2020139,0.0,08029,The Philadelphia / Camden area,2.4,The New York / Newark / Jersey City area,135.6
+las-vegas-us,2020129,0.0,04625,The Las Vegas / Henderson / North Las Vegas area,3.5,The Los Angeles / Long Beach / Anaheim area,352.9
+phoenix-us,2020103,0.0,04699,The Phoenix / Glendale / Scottsdale area,13.7,The Mesa / Chandler / Gilbert area,25.5
+san-diego-us,2020105,0.0,02471,The San Diego / Chula Vista / El Cajon area,7.6,The Tijuana area,30.8
+vancouver-ca,330110,0.0,00358,The Vancouver / Surrey / Burnaby area,12.0,The Seattle / Bellevue area,194.6
+san-antonio-us,2020144,0.0,05794,The San Antonio area,6.2,The Austin / Round Rock area,128.1
+calgary-ca,330109,0.0,01262,The Calgary area,1.7,The Edmonton / St. Albert area,279.8
+edmonton-ca,330109,0.0,01564,The Edmonton / St. Albert area,1.7,The Calgary area,282.2
+sydney-au,110101,0.0,02324,The Sydney area,13.7,The Wollongong area,69.1
+melbourne-au,110102,0.0,01747,The Melbourne area,9.0,The Point Cook / Werribee / Wyndham Vale area,23.7
+auckland-nz,1460102,0.0,01147,The Auckland area,4.9,The Sydney area,2135.2
+perth-au,110105,0.0,00498,The Perth / Joondalup area,2.4,The Adelaide area,2169.1
+brisbane-au,110103,0.0,02734,The Brisbane / Logan City area,5.5,The Sydney area,735.4
+adelaide-au,110104,0.0,01029,The Adelaide area,5.5,The Point Cook / Werribee / Wyndham Vale area,646.2
+zurich-ch,340104,0.0,01689,The Zurich area,0.4,The Stuttgart area,165.3
+geneva-ch,340101,0.0,03978,The Lyon / Villeurbanne area,111.1,The Turin area,170.8
+edinburgh-gb,670111,0.0,02186,The Edinburgh area,1.1,The Glasgow area,70.3
+tallinn-ee,590101,0.0,00572,The Helsinki / Vantaa area,86.7,The Riga area,277.5
+riga-lv,1160101,0.0,00102,The Riga area,1.6,The Helsinki / Vantaa area,366.2
+vilnius-lt,1140110,0.0,00724,The Minsk area,171.7,The Riga area,264.0
+helsinki-fi,610102,0.0,00572,The Helsinki / Vantaa area,5.4,The Saint Petersburg area,299.3
+oslo-no,1430101,0.0,00828,The Oslo area,2.5,The Gothenburg area,255.2
+reykjavik-is,92,0.0,00683,The Glasgow area,1257.5,The Edinburgh area,1287.6
+porto-pt,1570101,0.0,01058,The Porto / Vila Nova de Gaia / Rio Tinto area,1.2,The Lisbon / Amadora / Agualva-Cacém area,270.4
+krakow-pl,1540103,0.0,03662,The Krakow area,2.8,The Katowice / Zabrze / Bytom area,76.8
+ljubljana-si,1790109,0.0,00419,The Zagreb area,117.7,The Vienna area,278.8
+zagreb-hr,830101,0.0,00419,The Zagreb area,1.3,The Vienna area,266.7
+belgrade-rs,1740101,0.0,00573,The Belgrade area,3.5,The Budapest area,315.8
+sofia-bg,190105,0.0,00109,The Sofia area,1.7,The Thessaloniki area,230.7
+frankfurt-de,490107,0.0,03400,The Frankfurt / Offenbach am Main area,1.7,The Bonn area,135.8
+malaga-es,580115,0.0,03115,The Málaga area,2.0,The Seville area,156.0
+wellington-nz,1460109,0.0,01147,The Auckland area,488.9,The Wollongong area,2136.9
+tbilisi-ge,680111,0.0,00467,The Tbilisi area,3.7,The Yerevan area,171.0
+yerevan-am,80111,0.0,00312,The Yerevan area,1.4,The Tbilisi area,173.9
+montevideo-uy,2010101,0.0,00804,The Montevideo area,5.3,The La Plata / Berisso area,162.0
+panama-city-pa,1490108,0.0,00658,The Panama area,9.1,The Cartagena area,467.6
+kyoto-jp,970107,0.0,04874,The Otsu / Kusatsu / Ritto area,15.3,The Nara / Kashihara / Ikoma area,43.7
+chiang-mai-th,1880103,0.0,00173,The Chiang Mai area,2.4,The Pyinmana / Za Bu Thi Ri area,317.4
+kigali-rw,1640101,0.0,00597,The Kigali area,5.6,The Goma area,101.0
+seattle-us,2020148,0.0,05098,The Seattle / Bellevue area,4.8,The Vancouver / Surrey / Burnaby area,187.5
+boston-us,2020122,0.0,08255,The Boston / Cambridge / Quincy area,2.6,The New York / Newark / Jersey City area,298.0
+austin-us,2020144,0.0,05951,The Austin / Round Rock area,11.3,The San Antonio area,114.9
+abu-dhabi-ae,6,0.0,00325,The Abu Dhabi area,1.1,The Dubai / Sharjah / Ajman area,126.4
