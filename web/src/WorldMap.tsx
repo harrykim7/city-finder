@@ -1,12 +1,9 @@
 import { memo, useMemo, type PointerEvent } from "react";
 import type { SiteCity } from "./data";
 import type { Ranking } from "./lib/score";
-import { MAP, project } from "./lib/view";
+import { MAP, project, rankBands } from "./lib/view";
 import { LAND } from "./world";
 
-// One hue, dim to bright against the dark sea.
-const LOW = [62, 122, 136], HIGH = [205, 255, 244];
-const shade = (t: number) => `rgb(${LOW.map((a, i) => Math.round(a + (HIGH[i]! - a) * t)).join(" ")})`;
 const REACH = 12; // map units: how near the pointer must be to catch a dot
 
 /** The ranking holds the same facts, so the map is an extra way in, not the only one. */
@@ -14,8 +11,7 @@ export function WorldMap({ ranking, cities, current, over, onOver, onPick }: {
   ranking: Ranking; cities: SiteCity[]; current: string | undefined; over: string | null;
   onOver: (id: string | null) => void; onPick?: (id: string) => void;
 }) {
-  const scores = ranking.ranked.map((r) => r.score);
-  const max = scores[0] ?? 1, min = scores.at(-1) ?? 0;
+  const bands = rankBands(ranking.ranked.length);
   const dots = useMemo(() => {
     const place = new Map(ranking.ranked.map((r, i) => [r.id, { score: r.score, place: i + 1 }]));
     // Best cities last, so they sit on top where dots overlap.
@@ -44,23 +40,23 @@ export function WorldMap({ ranking, cities, current, over, onOver, onPick }: {
           onPointerMove={(e) => { const id = nearest(e); if (id !== over) onOver(id); }} onPointerLeave={() => onOver(null)}
           onClick={(e) => { const id = over ?? nearest(e as unknown as PointerEvent<SVGSVGElement>); if (id) onPick?.(id); }}>
           <Land />
-          {dots.map((d) => (
-            <circle key={d.id} cx={d.x} cy={d.y} r={d.rank ? 2.4 : 1} className={d.rank ? "dot" : "dot out"}
-              style={d.rank && { fill: shade(max === min ? 1 : (d.rank.score - min) / (max - min)) }} />
-          ))}
-          {shown && <circle cx={shown.x} cy={shown.y} r={4.6} className="ring" />}
+          {dots.map((d) => {
+            const band = d.rank && bands.find((b) => d.rank!.place <= b.last);
+            return <circle key={d.id} cx={d.x} cy={d.y} r={band?.r ?? 1} className={band ? "dot" : "dot out"} style={band && { fill: band.color }} />;
+          })}
+          {shown && <circle cx={shown.x} cy={shown.y} r={5} className="ring" />}
         </svg>
         {shown && (
           <p className={shown.x > MAP.width * 0.68 ? "map-label left" : "map-label"} style={{ left: `${(shown.x / MAP.width) * 100}%`, top: `${(shown.y / MAP.height) * 100}%` }}>
-            <strong>{shown.rank ? Math.round(shown.rank.score * 100) : "Not ranked"}</strong> {shown.name}
+            <strong>{shown.name}</strong> {shown.rank ? `Number ${shown.rank.place}, score ${Math.round(shown.rank.score * 100)}` : "Not ranked"}
           </p>
         )}
       </div>
-      <p className="scale">
-        Score {Math.round(min * 100)}
-        <span aria-hidden="true" style={{ background: `linear-gradient(to right, ${shade(0)}, ${shade(1)})` }} />
-        {Math.round(max * 100)}
-      </p>
+      {bands.length > 0 && (
+        <ul className="scale" aria-label="Rank colours">
+          {bands.map((b) => <li key={b.label}><span aria-hidden="true" style={{ background: b.color, width: `${b.r * 4}px`, height: `${b.r * 4}px` }} />{b.label}</li>)}
+        </ul>
+      )}
     </div>
   );
 }

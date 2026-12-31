@@ -18,3 +18,28 @@ export const PRESETS: Preset[] = [
 
 export const presetWeights = (p: Preset, ids: string[]) =>
   Object.fromEntries(ids.map((id) => [id, p.weights[id] ?? p.other]));
+
+/** Turning a preset off: back to the visitor's own weights, or to a neutral start if they had none. */
+export function withoutPreset(label: string, ids: string[], own: Record<string, number> | null): Record<string, number> {
+  if (own) return own;
+  const balanced = PRESETS[0]!;
+  return label === balanced.label ? Object.fromEntries(ids.map((id) => [id, balanced.other])) : presetWeights(balanced, ids);
+}
+
+/** Places on the map, best first. Brighter and bigger means ranked higher. */
+const BANDS = [
+  { last: 10, color: "#ffe14d", r: 3.2 },
+  { last: 25, color: "#ff9a4d", r: 2.7 },
+  { last: 50, color: "#dc6496", r: 2.3 },
+  { last: Infinity, color: "#7584d0", r: 1.9 },
+];
+export type Band = { last: number; color: string; r: number; label: string };
+export function rankBands(count: number): Band[] {
+  let first = 1;
+  return BANDS.flatMap((b) => {
+    const from = first, to = Math.min(b.last, count);
+    first = b.last + 1;
+    if (from > count) return [];
+    return [{ ...b, label: from === 1 ? `Top ${to}` : from === to ? `${to}` : `${from} to ${to}` }];
+  });
+}

@@ -1,5 +1,5 @@
-import { useState, type CSSProperties } from "react";
-import { PRESETS, presetWeights } from "./lib/view";
+import { useRef, useState, type CSSProperties } from "react";
+import { PRESETS, presetWeights, withoutPreset } from "./lib/view";
 import { GROUPS, people, type FactorText } from "./factors";
 import type { Factor } from "./lib/score";
 import { COLD_RANGE, HOT_RANGE, IDEAL_RANGE, MAX_WEIGHT, SIZES, type Settings } from "./lib/settings";
@@ -9,21 +9,31 @@ const percent = (x: number) => `${Math.round(x * 100)}%`;
 /** How much of the track to colour in. */
 const fill = (value: number, min: number, max: number) => ({ "--fill": (value - min) / (max - min) }) as CSSProperties;
 
-export function Controls({ settings, shares, factors, onChange, open, inert }: {
-  settings: Settings; shares: Record<string, number>; factors: Factor[]; onChange: (s: Settings) => void; open: boolean; inert: boolean;
+export function Controls({ settings, shares, factors, onChange, open, collapsed, onToggle }: {
+  settings: Settings; shares: Record<string, number>; factors: Factor[]; onChange: (s: Settings) => void; open: boolean;
+  collapsed: boolean; onToggle: () => void;
 }) {
   const ids = factors.map((f) => f.id);
   const [tuning, setTuning] = useState<string | null>(null);
   const isOn = (weights: Record<string, number>) => ids.every((id) => weights[id] === settings.weights[id]);
+  const own = useRef<Record<string, number> | null>(null); // the visitor's weights from before they picked a preset
+  if (!PRESETS.some((p) => isOn(presetWeights(p, ids)))) own.current = settings.weights;
   return (
-    <section id="controls" className={open ? "pane controls open" : "pane controls"} aria-labelledby="controls-title" inert={inert}>
-      <h2 id="controls-title" className="pane-title">What matters to you</h2>
+    <section id="controls" className={open ? "controls open" : "controls"} aria-labelledby="controls-title">
+      <h2 id="controls-title">
+        <button type="button" className="fold" aria-expanded={!collapsed} aria-label="What matters to you" title={collapsed ? "Show what matters to you" : "Hide"} onClick={onToggle}>
+          <span>What matters to you</span><Icon name={collapsed ? "tune" : "close"} />
+        </button>
+      </h2>
+      {!collapsed && <div className="controls-body">
       <div className="presets" role="group" aria-label="Presets">
         {PRESETS.map((p) => {
           const weights = presetWeights(p, ids);
+          const on = isOn(weights);
           return (
-            <button key={p.label} type="button" className="chip" aria-pressed={isOn(weights)} onClick={() => onChange({ ...settings, weights })}>
-              {p.label}
+            <button key={p.label} type="button" className="chip" aria-pressed={on}
+              onClick={() => onChange({ ...settings, weights: on ? withoutPreset(p.label, ids, own.current) : weights })}>
+              {p.label}{on && <Icon name="close" />}
             </button>
           );
         })}
@@ -41,6 +51,7 @@ export function Controls({ settings, shares, factors, onChange, open, inert }: {
               : <p key={f.id} className="factor unavailable">{f.label}, coming soon</p>)}
         </section>
       ))}
+      </div>}
     </section>
   );
 }

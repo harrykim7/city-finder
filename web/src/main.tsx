@@ -1,4 +1,4 @@
-import "@fontsource-variable/instrument-sans/wdth.css";
+import "@fontsource-variable/instrument-sans";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { App } from "./App";

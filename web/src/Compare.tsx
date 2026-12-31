@@ -13,12 +13,12 @@ export function Compare({ a, b, cities, ranking, shares, ideal, onChange }: {
   const pair = [a, b];
   const score = (c: SiteCity) => ranking.ranked.find((r) => r.id === c.id)?.score;
   return (
-    <section className="detail compare" aria-labelledby="compare-title">
-      <div className="detail-head">
-        <h2 id="compare-title">Compare</h2>
-        <button type="button" className="btn ghost end-compare" onClick={() => onChange(undefined)}><Icon name="close" />End comparison</button>
+    <section className="compare" aria-labelledby="compare-title">
+      <div className="compare-head">
+        <h2 id="compare-title" tabIndex={-1}>Side by side</h2>
+        <button type="button" className="btn ghost" onClick={() => onChange(undefined)}><Icon name="close" />Close</button>
       </div>
-      <table className="facts">
+      <table>
         <thead>
           <tr>
             <th scope="col"><span className="sr-only">Factor</span></th>

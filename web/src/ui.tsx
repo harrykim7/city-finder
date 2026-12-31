@@ -54,7 +54,67 @@ export function useGlide(keys: string) {
     }
     tops.current = next;
   }, [keys]);
+  // Opening a city moves the rows below it, so keep the remembered places fresh.
+  useEffect(() => {
+    if (!list.current) return;
+    const watch = new ResizeObserver(() => {
+      for (const row of list.current?.children ?? []) tops.current.set(row.id, (row as HTMLElement).offsetTop);
+    });
+    watch.observe(list.current);
+    return () => watch.disconnect();
+  }, []);
   return list;
+}
+
+const OPEN_MS = 280;
+
+/** Unfolds its content, and folds it away again before removing it. */
+export function Reveal({ open, children }: { open: boolean; children: ReactNode }) {
+  const [shown, setShown] = useState(open);
+  const last = useRef(children);
+  if (open) last.current = children;
+  if (open && !shown) setShown(true);
+  useEffect(() => {
+    if (open || !shown) return;
+    const t = setTimeout(() => setShown(false), calm() ? 0 : OPEN_MS);
+    return () => clearTimeout(t);
+  }, [open, shown]);
+  if (!open && !shown) return null;
+  return <div className={open ? "reveal" : "reveal closing"} inert={!open}><div>{last.current}</div></div>;
+}
+
+let stopGlide = () => {};
+/** Scrolls until `id` sits under the header. It aims again on every frame, because rows fold and unfold on the way. */
+export function glideTo(id: string, focus?: string) {
+  stopGlide();
+  const from = window.scrollY;
+  let frame = 0, length = 0, done = 0, before = performance.now();
+  const stop = () => {
+    cancelAnimationFrame(frame);
+    for (const e of ["wheel", "touchstart", "keydown"]) window.removeEventListener(e, stop);
+  };
+  const step = (now: number) => {
+    const el = document.getElementById(id);
+    if (!el) return stop();
+    length ||= Math.abs(el.getBoundingClientRect().top) > window.innerHeight * 2 ? 700 : 450;
+    // A slow frame slows the glide down instead of making it skip ahead.
+    done += Math.min(32, Math.max(0, now - before));
+    before = now;
+    const t = calm() ? 1 : Math.min(1, done / length);
+    const eased = t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2;
+    const head = document.querySelector<HTMLElement>(".header")?.offsetHeight ?? 0;
+    const target = el.getBoundingClientRect().top + window.scrollY - head;
+    window.scrollTo({ top: from + (target - from) * eased, behavior: "instant" });
+    if (t < 1) frame = requestAnimationFrame(step);
+    else {
+      stop();
+      if (focus) document.getElementById(focus)?.focus({ preventScroll: true });
+    }
+  };
+  // The visitor's own scrolling always wins.
+  for (const e of ["wheel", "touchstart", "keydown"]) window.addEventListener(e, stop, { passive: true });
+  stopGlide = stop;
+  frame = requestAnimationFrame(step);
 }
 
 /** Morphs the map from one screen to the next where the browser can. */
