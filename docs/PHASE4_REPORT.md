@@ -1,6 +1,6 @@
 # Phase 4: 204 cities
 
-Run on 31 December 2026. Status: every source is loaded for 204 cities except climate, which covers 91.
+Run on 31 December 2026. Status: every source is loaded for 204 cities. Climate covered 91 that day and all 204 from 1 January 2027.
 
 ## How the cities were chosen
 
@@ -22,11 +22,11 @@ Run on 31 December 2026. Status: every source is loaded for 204 cities except cl
 
 ## Climate download
 
-Open-Meteo allows 10,000 free calls a day and counts about 261 per city, so 38 cities a day. The first version of the script waited for the server to refuse, which it never did, and about 112 downloads ran in one day: roughly three days' allowance. `sources/climate.py` now counts its own use and will not start again until the excess is worked off (from 2 January). Run it once a day until about 5 January:
+Open-Meteo's API allows 10,000 free calls a day and counts about 261 per city, so 38 cities a day. The first version of the script ran about 112 downloads in one day, three days' allowance, so the API was off limits until 2 January.
 
-    cd pipeline && PYTHONPATH=. .venv/bin/python -m sources.climate && PYTHONPATH=. .venv/bin/python build.py --partial
+Open-Meteo also publishes the same ERA5 data as open bulk files on AWS (CC BY 4.0), with no daily limit. `sources/climate_bulk.py` reads the other 113 cities from there and derives the daily values with Open-Meteo's published formulas. All 91 cities that came from the API were read again this way to check it: both yearly counts agree to within a day. To add cities:
 
-Until then `build.py` without `--partial` fails, and the site shows only the 91 complete cities.
+    cd pipeline && PYTHONPATH=. .venv/bin/python -m sources.climate_bulk && PYTHONPATH=. .venv/bin/python -m sources.climate && PYTHONPATH=. .venv/bin/python build.py --public
 
 ## Rules changed
 

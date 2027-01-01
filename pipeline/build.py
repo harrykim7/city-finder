@@ -69,7 +69,7 @@ def mean_scaled(raw, cols):
 
 
 def waiting(raw):
-    """Cities whose climate download is still to come: Open-Meteo's free limit allows about 38 a day."""
+    """Cities whose climate download is still to come."""
     return [i for i in raw.index if pd.isna(raw.loc[i, "temperature"])]
 
 
@@ -78,7 +78,7 @@ def build(df, raw, partial=False, public=False):
     `public` applies the plan's fallbacks: national homicide rates instead of UNODC's city table, and no English factor."""
     places, late = cities(), set(waiting(raw))
     if late and not partial:
-        raise ValueError(f"no climate data yet for {len(late)} cities: run sources.climate, or build with --partial")
+        raise ValueError(f"no climate data yet for {len(late)} cities: run sources.climate_bulk and sources.climate, or build with --partial")
     ids = [c["id"] for c in places]
     meta = {(r.city_id, r.factor): r for r in df.itertuples()}
 

@@ -16,7 +16,7 @@ Tests: `npm test` in `web/`, and `PYTHONPATH=. .venv/bin/python -m pytest` in `p
 
 ## Update and deploy
 
-1. In `pipeline/`: `PYTHONPATH=. .venv/bin/python build.py --partial --public`. `--partial` leaves out cities still waiting for climate data. `--public` leaves out sources we don't have permission to publish.
+1. In `pipeline/`: `PYTHONPATH=. .venv/bin/python build.py --public`. `--public` leaves out sources we don't have permission to publish.
 2. In `web/`: `npm test && npx cf deploy`
 
 The web build stops if the data was made without `--public`. Don't commit that data either.

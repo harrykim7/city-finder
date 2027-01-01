@@ -1,5 +1,6 @@
 """Open-Meteo ERA5 archive. Ten years of daily data per city, ~261 API calls each.
-Free limits: 600/min, 5,000/hour, 10,000/day, so about 38 cities a day."""
+Free limits: 600/min, 5,000/hour, 10,000/day, so about 38 cities a day.
+climate_bulk.py gets the same data without that limit: run it first and this only adds up the results."""
 import json
 import sys
 import time
@@ -33,11 +34,26 @@ class DailyLimit(Exception):
     pass
 
 
+def saved(c):
+    """The downloaded file, from the API if there is one, otherwise from the bulk data."""
+    return next((p for d in ("openmeteo", "openmeteo_bulk") if (p := RAW / d / f"{c['id']}.json").exists()), None)
+
+
+def summary(cid, d):
+    """The two yearly counts and the temperature histogram, from one city's daily series."""
+    ny = Y1 - Y0 + 1
+    t = [x for x in d["apparent_temperature_max"] if x is not None]
+    s = [(a, b) for a, b in zip(d["sunshine_duration"], d["daylight_duration"]) if a is not None and b]
+    if min(len(t), len(s)) < 0.98 * len(d["time"]):
+        raise RuntimeError(f"{cid}: too many missing days")
+    return dict(temperature=sum(abs(x - 22) <= 6 for x in t) / ny, sunny=sum(a / b >= SUNNY for a, b in s) / ny, bins=bins(t, ny))
+
+
 def download(c):
     """One city. Waits out the minute and hour limits; the day limit ends the run (rerun tomorrow, finished cities are kept)."""
+    if saved(c):
+        return saved(c).read_bytes()
     path = RAW / "openmeteo" / f"{c['id']}.json"
-    if path.exists():
-        return path.read_bytes()
     done = [p.stat().st_mtime for folder in ("openmeteo", "openmeteo_alt") for p in (RAW / folder).glob("*.json")]
     if not within_limit(done, time.time()):
         raise DailyLimit("Free daily allowance used up. Run this again tomorrow; finished cities are kept.")
@@ -59,7 +75,7 @@ def download(c):
 def main():
     rows, stopped = [], "--cached" in sys.argv  # --cached: only use what is already downloaded
     for c in cities():
-        if stopped and not (RAW / "openmeteo" / f"{c['id']}.json").exists():
+        if stopped and not saved(c):
             rows += [row(c["id"], f, None, None, "city", "openmeteo_era5", "waiting for the daily limit") for f in ("temperature", "sunny")]
             continue
         try:
@@ -69,19 +85,11 @@ def main():
             stopped = True
             rows += [row(c["id"], f, None, None, "city", "openmeteo_era5", "waiting for the daily limit") for f in ("temperature", "sunny")]
             continue
-        d = json.loads(raw)["daily"]
-        ny = Y1 - Y0 + 1
-        t = [x for x in d["apparent_temperature_max"] if x is not None]
-        s = [(a, b) for a, b in zip(d["sunshine_duration"], d["daylight_duration"]) if a is not None and b]
-        if min(len(t), len(s)) < 0.98 * len(d["time"]):
-            raise RuntimeError(f"{c['id']}: too many missing days")
-        yr = f"{Y0}-{Y1}"
-        near = sum(abs(x - 22) <= 6 for x in t) / ny
-        sunny = sum(a / b >= SUNNY for a, b in s) / ny
-        rows.append(row(c["id"], "temperature", round(near, 1), yr, "city", "openmeteo_era5",
-                        "days within 6C of 22C; bins=" + json.dumps(bins(t, ny))))
-        rows.append(row(c["id"], "sunny", round(sunny, 1), yr, "city", "openmeteo_era5"))
-        print(c["id"], near, sunny, flush=True)
+        got, yr = summary(c["id"], json.loads(raw)["daily"]), f"{Y0}-{Y1}"
+        rows.append(row(c["id"], "temperature", round(got["temperature"], 1), yr, "city", "openmeteo_era5",
+                        "days within 6C of 22C; bins=" + json.dumps(got["bins"])))
+        rows.append(row(c["id"], "sunny", round(got["sunny"], 1), yr, "city", "openmeteo_era5"))
+        print(c["id"], got["temperature"], got["sunny"], flush=True)
     write_tidy("climate", rows)
 
 

@@ -23,7 +23,7 @@ The visitor's version is `web/methods.html`. This one adds what a maintainer nee
 | Low cost of living | Price level of household spending, US = 100 | World Bank `PA.NUS.PRVT.PLI` |
 | Safety | Homicides per 100,000: city figure from 2018 or later, otherwise national | UNODC city table; World Bank `VC.IHR.PSRC.P5` |
 | Stable, well-served country | Average of political stability and health coverage | World Bank `GOV_WGI_PV_SC` and `SH_UHC_SCI` |
-| Your temperature | Days a year within 6 °C of the ideal, by daily maximum apparent temperature, 2016–2025 | Open-Meteo (ERA5) |
+| Your temperature | Days a year within 6 °C of the ideal, by daily maximum apparent temperature, 2016–2025 | Open-Meteo (ERA5), through its API or its open data on AWS |
 | Few extreme days | Days a year whose maximum apparent temperature is 32 °C or more, or below 0 °C (visitor can set 26 to 40 and −20 to 14). One factor, because a separate cold factor gives every tropical city full marks. Balanced doubles its weight | Open-Meteo (ERA5) |
 | Sunny days | Days with sunshine for 80% of daylight, 2016–2025 | Open-Meteo (ERA5) |
 | Clean air | PM2.5, not loaded yet | GHS-UCDB |
